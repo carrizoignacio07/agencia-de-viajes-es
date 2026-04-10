@@ -1,0 +1,104 @@
+:root {
+    --main-white: #ffffff;
+    --main-soft: #E4DFDA;
+    --main-sage: #CDC392;
+    --main-black: #000000;
+    --main-baby-blue: #9EB7E5;
+    --main-light-blue: #648DE5;
+    --main-blue: #304C89;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.8rem; /* 18px */
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--main-white);
+    background-color: var(--main-light-blue);
+}
+
+h1,
+h2 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    text-align: center;
+}
+
+h1 {
+    padding-top: 50px;
+    margin: 50px;
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 3.5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--main-blue);
+    z-index: 10;
+}
+
+.nav-list {
+    display: flex;
+    padding: 1rem;
+    margin-right: 2rem;
+    list-style-type: none;
+}
+
+li a {
+    display: block;
+    color: var(--main-white);
+    font-size: 2rem;
+    padding: 2rem;
+    padding: 8px 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+li a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+li a:hover:not(.active) {
+    background-color: var(--main-baby-blue);
+    color: white;
+}
+
+header {
+    background-color: var(--light-blue);
+    color: var(--main-white);
+    width: 100%;
+    padding: 20px 150px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    font-size: 2rem;
+    margin: 30px 70px;
+}
